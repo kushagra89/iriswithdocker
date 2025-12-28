@@ -11,4 +11,4 @@ model = RandomForestClassifier()
 model.fit(X,y)
 
 #save the trained model
-joblib.dump(model, 'model.joblib')
+joblib.dump(model, 'app/model.joblib')

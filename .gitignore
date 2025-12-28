@@ -1,0 +1,26 @@
+# Python 
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environments (Virtual Envs)
+venv/
+env/
+.env
+.venv/
+
+# Docker
+.dockerignore
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Machine Learning & Data
+# Ignore local datasets, but keep the model if you want it tracked
+data/
+*.log
+
+# If your model files are very large (>100MB), ignore them and use Git LFS
+# app/model.joblib

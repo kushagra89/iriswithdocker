@@ -1,0 +1,11 @@
+services:
+  iris-api:
+    build:
+    container_name: iris_service
+    ports:
+    - "8000:8000"
+    volumes:
+      - .:/app
+    environment:
+      - MODEL_PATH=app/model.joblib
+    restart: always
